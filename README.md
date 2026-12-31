@@ -76,7 +76,6 @@
 - [Shell](#shell)
 - [Svelte](#svelte)
 - [Swift](#swift)
-- [Text](#text)
 - [Thrift](#thrift)
 - [TypeScript](#typescript)
 - [Vim Script](#vim-script)
@@ -463,7 +462,7 @@
 
 ## Go 
 
-- [athuld/GoAndBypassCloudflare](https://github.com/athuld/GoAndBypassCloudflare) - A Cloudflare bypass service written in go.
+- [athuld/GoAndBypassCloudflare](https://github.com/athuld/GoAndBypassCloudflare) - Fast, drop-in FlareSolverr-compatible Cloudflare bypass service in Go with browser pooling, caching, request mirroring, and a live TUI dashboard.
 - [boracomet/go-anything](https://github.com/boracomet/go-anything) - Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
 - [charmbracelet/turtle](https://github.com/charmbracelet/turtle) - 🐢 The Charm™ Shell Toolkit
 - [abiosoft/colima](https://github.com/abiosoft/colima) - Container runtimes on macOS (and Linux) with minimal setup
@@ -2301,10 +2300,6 @@
 - [OpenEmu/OpenEmu](https://github.com/OpenEmu/OpenEmu) - 🕹 Retro video game emulation for macOS
 - [JK3Y/NPS-Browser-macOS](https://github.com/JK3Y/NPS-Browser-macOS) - macOS version of NPS Browser
 - [swiftlang/swift](https://github.com/swiftlang/swift) - The Swift Programming Language
-
-## Text 
-
-- [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists) - DNS-Blocklists: For a better internet - keep the internet clean!
 
 ## Thrift 
 
